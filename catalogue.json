@@ -1,0 +1,135 @@
+{
+ "settings": {
+  "name": "Zeynab Collection",
+  "wa": "221774498792",
+  "city": "Dakar, Sénégal",
+  "wave": "",
+  "zones": "Dakar = 1500\nBanlieue (Pikine, Guédiawaye, Rufisque) = 2500\nRégions = 3500\nRetrait sur place = 0",
+  "cats": "Classique, Brodée, Kimono, Papillon"
+ },
+ "products": [
+  {
+   "id": "a1",
+   "name": "Abaya Nour",
+   "price": 25000,
+   "cat": "Classique",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "colors": [
+    "Noir",
+    "Bleu nuit",
+    "Taupe"
+   ],
+   "desc": "Coupe droite fluide en crêpe de soie, manches larges.",
+   "stock": true,
+   "order": 1,
+   "badge": "Nouveau",
+   "photos": []
+  },
+  {
+   "id": "a2",
+   "name": "Abaya Rokhaya brodée",
+   "price": 38000,
+   "oldPrice": 45000,
+   "cat": "Brodée",
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "Noir",
+    "Bordeaux"
+   ],
+   "desc": "Broderies dorées au col, aux poignets et à l'ourlet.",
+   "stock": true,
+   "order": 2,
+   "badge": "Spécial Tabaski",
+   "photos": []
+  },
+  {
+   "id": "a3",
+   "name": "Kimono Awa",
+   "price": 22000,
+   "cat": "Kimono",
+   "sizes": [
+    "Taille unique"
+   ],
+   "colors": [
+    "Beige",
+    "Rose poudré",
+    "Kaki"
+   ],
+   "desc": "Abaya ouverte façon kimono, tissu léger.",
+   "stock": true,
+   "order": 3,
+   "badge": "Coup de cœur",
+   "photos": []
+  },
+  {
+   "id": "a4",
+   "name": "Abaya Papillon Mariama",
+   "price": 30000,
+   "cat": "Papillon",
+   "sizes": [
+    "Taille unique"
+   ],
+   "colors": [
+    "Lilas",
+    "Noir",
+    "Émeraude"
+   ],
+   "desc": "Coupe papillon très ample, confortable par forte chaleur.",
+   "stock": true,
+   "order": 4,
+   "badge": "Édition limitée",
+   "photos": []
+  },
+  {
+   "id": "a5",
+   "name": "Abaya Fatou classique",
+   "price": 18000,
+   "cat": "Classique",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "Noir",
+    "Gris",
+    "Marron"
+   ],
+   "desc": "Le basique indispensable, tissu nida.",
+   "stock": true,
+   "order": 5,
+   "photos": []
+  },
+  {
+   "id": "a6",
+   "name": "Abaya Khadija perlée",
+   "price": 42000,
+   "cat": "Brodée",
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "colors": [
+    "Blanc",
+    "Beige"
+   ],
+   "desc": "Perles cousues main, voile assorti.",
+   "stock": false,
+   "order": 6,
+   "photos": []
+  }
+ ]
+}
